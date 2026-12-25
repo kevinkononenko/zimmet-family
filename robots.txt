@@ -1,0 +1,73 @@
+# The Zimmet family history.
+#
+# This is a private family record about real people, several of them living.
+# It is published so that relatives can read it, not so that it can be
+# indexed, archived or scraped. Please respect that.
+#
+# Search engines are allowed to crawl, and only to crawl: every page carries
+# <meta name="robots" content="noindex"> so nothing here reaches search
+# results. Blocking them outright would stop them reading that instruction.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Archivers and AI training crawlers: please stay out entirely.
+
+User-agent: ia_archiver
+Disallow: /
+
+User-agent: archive.org_bot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+# Anyone not named above.
+
+User-agent: *
+Disallow: /

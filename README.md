@@ -41,6 +41,16 @@ Claims are graded on the site itself:
 Where sources disagree, both readings are given. Nothing is re-hosted: the
 Sources page links to the archives themselves.
 
+## Not indexed
+
+Every page carries `<meta name="robots" content="noindex, noarchive">`, and
+`robots.txt` asks archivers and AI-training crawlers to stay out. Search
+engines are allowed to *crawl* — deliberately, since a crawler blocked by
+`robots.txt` never reads the `noindex` and could still list a bare URL.
+
+The site stays reachable to anyone with the link. It should not turn up in a
+search for a relative's name.
+
 ## Living people
 
 Living relatives appear by name only — no birth dates, no death dates, no
