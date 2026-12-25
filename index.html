@@ -455,7 +455,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;font-family:system-ui
     <h3>Open questions, and where the answers are</h3>
     <table class="t">
       <tr><th>Question</th><th>Next record</th></tr>
-      <tr><td>Friedrich's exact birthplace. <strong>Podhajce, Galicia</strong> is the working answer — his brother was born there and the manifest town begins PODH — but one source carries no citation and the other is crossed by an inspector's ink, so it is not yet proved.</td><td>Josef's 1901 Rădăuți marriage record, image P1120493, free on request from the Bukovina transcribers</td></tr>
+      <tr><td>Friedrich's birthplace. <strong>No document names his town.</strong> His daughters' Chicago birth certificates, the only contemporary records to state it, say only <em>Austria</em>; the 1928 manifest index says <em>Roumania</em>, the country he lived in by then. <strong>Podhajce in Galicia</strong> remains the working answer — Austria covers Galicia, his brother is recorded as born there, and the manifest's illegible town begins PODH — but it is an inference, not a fact.</td><td>Josef's 1901 Rădăuți marriage record, image P1120493, free on request from the Bukovina transcribers</td></tr>
       <tr><td>Whether Mirjam Pesate was Joel Leib's mother. She died in 1926 aged 86, which would make her about ten when he was born.</td><td>Sadagora vital records; an earlier marriage of Elie's</td></tr>
       <tr><td>Where Friedrich is buried. He died at Rădăuți in 1937, but the one Zimmet Friedrich in the cemetery index lies in a row of 1916–19 burials.</td><td>Rădăuți 1937 civil death register, Suceava County Archives</td></tr>
       <tr><td>What became of Minnie Kantor, born July 1893, present in 1900 and 1905 and then absent from every later record. The one Minnie Kantor buried at her mother's cemetery died in 1938 aged <strong>70</strong>, so she is a different woman — that candidate is now ruled out.</td><td>Mount Lebanon's own plot register, which Find a Grave does not carry</td></tr>
@@ -540,8 +540,9 @@ const P={
  "Raised her family in Queens over sixty years; endowed scholarships at Hunter College and was named to its Hall of Fame.",
  "Died 16 March 2021 in Phoenix, aged 96."]},
 4:{n:"Friedrich Zimmet",s:"1875 – 1937",f:"z",d:[
- "Born 10 May 1875. Best reading of his birthplace: <strong>Podhajce, Galicia</strong> — today Pidhaitsi, in Ternopil oblast, Ukraine.",
-   "Two independent pointers: his brother Josef is recorded as born at Podhajce in 1866, and the 1928 manifest gives his birth town as a word beginning PODH before an inspector’s ink crosses it.",
+ "Born 10 May 1875. The only contemporary records of his birthplace — his daughters’ Chicago birth certificates — say one word: <strong>Austria</strong>.",
+   "Best reading of the town: <strong>Podhajce, Galicia</strong>, today Pidhaitsi in Ternopil oblast, Ukraine. This is an inference, not a documented fact.",
+   "It rests on two indirect things: his brother Josef is recorded as born at Podhajce in 1866, on a tree entry carrying no source, and the 1928 manifest gives his birth town as a word beginning PODH before an inspector’s ink crosses it.",
  "A merchant. By family account he visited cousins in Milwaukee and Chicago in 1902.",
  "Sailed on the S.S. Columbus to New York in October 1928, aged 53, on a visa issued at Berlin.",
  "Died in 1937 at Rădăuți. His grave has not been identified.",
@@ -735,14 +736,26 @@ const DOCS=[
  en:"Here rests my dear wife and our most beloved mother — Jetti Zimmet, née Katz, born 8 October 1876 in Radautz, died 24 December 1930 in Leipzig.",
  note:"\u201cMy dear wife\u201d is Friedrich's own voice. He outlived her by seven years and set the stone. Leo was thirteen. The stone still stands; the Leipzig community put a photograph of it online in 2024, ninety-four years after it was cut."},
 
-{t:"Line nineteen of the Columbus",y:"29 Oct 1928",src:"New York Passenger and Crew Lists · image 785 of 985, arrivals 29–30 October 1928",
+{t:"Two certificates in Cook County",y:"1904 and 1905",u:"https://www.familysearch.org/ark:/61903/1:1:NQR3-3YG",
+ src:"Illinois, Cook County, Birth Certificates, 1871–1953 · certificates 19958 and 20272",
+ who:["Friedrich Zimmet","Jetti Katz","Minna Zimmet","Rose (Rosa) Zimmet"],
+ sheet:{hd:"County of Cook · State of Illinois",ti:"Certificate of Birth",rows:[
+   ["Child","Minnie Zimet · 3 Feb 1904"],["Certificate","19958"],
+   ["Father","Frederick Zimet, 28, Austria"],["Mother","Yette Katz Zimet, 23, Austria"],
+   ["Child","Rosa Zimet · 26 Oct 1905"],["Certificate","20272"],
+   ["Father","Fred Zimet, 28, Austria"],["Mother","Yettie Katz, 28, Austria"]]},
+ orig:"Minnie Zimet, born 3 February 1904, Chicago · father Frederick Zimet, 28, Austria · mother Yette Katz Zimet, 23, Austria — certificate 19958. Rosa Zimet, born 26 October 1905, Chicago · father Fred Zimet, 28, Austria · mother Yettie Katz, 28, Austria — certificate 20272.",
+ en:"Two daughters born to Friedrich Zimmet and Jetti Katz in Chicago, eighteen months apart, each registered with Cook County.",
+ note:"Found by Judy Zimmet, and the documents that prove the family’s American years. They also carry the only contemporary statement of where Friedrich himself was born, and it is a single word: <strong>Austria</strong>. That covers both Galicia and the Bukovina, which were Austrian in 1875. No record found so far names his town."},
+
+{t:"Line nineteen of the Columbus",y:"29 Oct 1928",u:"https://www.familysearch.org/ark:/61903/1:1:24XC-C86",src:"New York Passenger and Crew Lists · image 785 of 985, arrivals 29–30 October 1928",
  who:["Friedrich Zimmet"],
  sheet:{hd:"List or Manifest of Alien Passengers",ti:"S.S. Columbus",rows:[
    ["Name","Zimmet, Friedrich"],["Age","53"],["Calling","Merchant"],
    ["Nationality","Roumania"],["Place of birth","Roumania · PODH…"],["Visa","No. 666, Berlin"]]},
  orig:"19 · ZIMMET · FRIEDRICH · 53 · M · M · MERCHT · ROUMANIA · PODH… · 666 · BERLIN",
  en:"Line 19: Zimmet, Friedrich, aged 53, male, married, merchant, Romanian, born in Romania at a town beginning Podh…, immigration visa number 666 issued at Berlin.",
- note:"A visa issued at Berlin confirms he was living in Germany when he sailed. The town of birth is the one thing that will not resolve: an inspector drew a heavy check mark and a figure 3 straight across the cell. It begins PODH, and his brother Josef is recorded as born at Podhajce in Galicia — strongly suggestive, not yet proof."},
+ note:"A visa issued at Berlin confirms he was living in Germany when he sailed. The town of birth is the one thing that will not resolve: an inspector drew a heavy check mark straight across the cell. It begins PODH. FamilySearch’s own indexers could not read it either — their index gives his birth only as <em>Roumania, estimated 1875</em>, which is the country he was living in by 1928, not the empire he was born in. His daughters’ Chicago certificates both say Austria."},
 
 {t:"A tailor's son marries in Harlem",u:"https://a860-historicalvitalrecords.nyc.gov/view/9249735",y:"9 Apr 1922",src:"NYC Department of Health certificate M-M-1922-0010821 · Municipal Archives",
  who:["Benjamin Goldin","Elizabeth Kantor","Beryl Goldin","Jacob Kantor"],
@@ -991,10 +1004,10 @@ const BRANCHES=[
     {n:"Samuel Isak Zimmet",b:"1912",bp:"Rădăuți",tag:["t1","Documented"],
      note:"All eight children come from the Rădăuți birth index. What became of the seven who survived infancy is not known."}
    ]},
-  {n:"Friedrich Zimmet",tag:["t1","Documented"],b:"10 May 1875",bp:"probably Podhajce, Galicia (now Pidhaitsi, Ukraine)",
+  {n:"Friedrich Zimmet",tag:["t1","Documented"],b:"10 May 1875",bp:"Austria — probably Podhajce, Galicia (now Pidhaitsi, Ukraine)",
    d:"1937",dp:"Rădăuți",bur:"grave not identified",
    sp:{n:"Jetti (Yetti) Katz",b:"10 October 1876, Rădăuți",d:"24 December 1930, Leipzig"},
-   note:"He and Yetti spent roughly five years in America in the 1900s \u2014 two daughters born in Chicago, a son born and buried in Brooklyn \u2014 and then went back to Europe, to Leipzig. The family account that he \u201cvisited\u201d Milwaukee and Chicago in 1902 understates it. Podhajce is the best answer the records allow, and it comes from two independent directions: his elder brother Josef is recorded as born there in 1866, and the 1928 manifest enters his birth town as a word beginning PODH, struck across by an inspector’s ink. Neither is proof alone; together they point one way. A merchant. Sailed to New York on the S.S. Columbus, arriving 29 October 1928 aged 53 on a visa issued at Berlin. The one Friedrich Zimmet in the Rădăuți cemetery index lies in a row of 1916–19 burials, so it is not him.",
+   note:"<strong>On his birthplace, plainly:</strong> no document names his town. The two Chicago birth certificates of his daughters, the only contemporary records that state it, both say simply <em>Austria</em>, and the 1928 manifest index says <em>Roumania</em> — the country he was living in by then. Podhajce is an inference from two indirect things: his brother Josef is recorded as born there, on a tree entry with no source, and the manifest’s illegible town begins PODH. Austria fits Galicia. He and Yetti spent roughly five years in America in the 1900s \u2014 two daughters born in Chicago, a son born and buried in Brooklyn \u2014 and then went back to Europe, to Leipzig. The family account that he \u201cvisited\u201d Milwaukee and Chicago in 1902 understates it. Podhajce is the best answer the records allow, and it comes from two independent directions: his elder brother Josef is recorded as born there in 1866, and the 1928 manifest enters his birth town as a word beginning PODH, struck across by an inspector’s ink. Neither is proof alone; together they point one way. A merchant. Sailed to New York on the S.S. Columbus, arriving 29 October 1928 aged 53 on a visa issued at Berlin. The one Friedrich Zimmet in the Rădăuți cemetery index lies in a row of 1916–19 burials, so it is not him.",
    kids:[
     {n:"Samuel \"Semi\" Zimmet",tag:["t2","Tree"],b:"24 March 1902",bp:"Bukovina, Austria",
      d:"18 December 1956",dp:"Tel Aviv, Israel",
@@ -1340,14 +1353,31 @@ const SOURCES=[
   c:"1900 Manhattan: Jacob, Hana and three children. 1905 New York State: the same household, youngest absent. 1930–1950 the Bronx: Benjamin, Elizabeth and Shirley.",
   u:"",l:""},
  {t:"Friedrich Zimmet on the S.S. Columbus, arrived New York 29–30 October 1928",
-  c:"New York passenger and crew lists, image 785 of 985, line 19. Aged 53, merchant, immigration visa no. 666 issued at Berlin; birth town entered as a word beginning PODH, crossed by an inspector's ink.",
-  u:"",l:""},
+  c:"New York passenger and crew lists, image 785 of 985, line 19. Aged 53, merchant, immigration visa no. 666 issued at Berlin; birth town entered as a word beginning PODH, crossed by an inspector's ink. Indexed copy linked below under FamilySearch.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:24XC-C86",l:"FamilySearch ark 1:1:24XC-C86"},
  {t:"Naturalisation of Benjamin Goldin, 1922",
   c:"New York County, certificate no. 138083, petitions vol. 578. Born 5 December 1896 at Grodna, Russia.",
   u:"",l:""},
  {t:"Social Security applications and claims — Lina and Leo",
-  c:"Lina Kreisler, born 27 February 1914 at Leipzig, daughter of Fred Zimmet and Yettie Katz, died 11 April 2001. Josef Leo Zimmet, born 7 April 1917 at Leipzig, son of Fred Zimet and Getta Katz, died 18 April 1999.",
+  c:"Lina Kreisler, born 27 February 1914 at Leipzig, daughter of Fred Zimmet and Yettie Katz, died 11 April 2001, last resident in ZIP 92128. Josef Leo Zimmet, born 7 April 1917 at Leipzig, son of Fred Zimet and Getta Katz, died 18 April 1999, ZIP 11367. NUMIDENT copies linked below under FamilySearch.",
   u:"",l:""}]},
+
+{g:"FamilySearch — indexed records (free account needed to view images)",items:[
+ {t:"Minnie Zimet, born 3 February 1904, Chicago",
+  c:"Illinois, Cook County, Birth Certificates, 1871–1953, certificate 19958. Father Frederick Zimet, 28, born Austria; mother Yette Katz Zimet, 23, Austria. Attached by Judy Zimmet.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:NQR3-3YG",l:"FamilySearch ark 1:1:NQR3-3YG"},
+ {t:"Rosa Zimet, born 26 October 1905, Chicago",
+  c:"Illinois, Cook County, Birth Certificates, 1871–1953, certificate 20272. Father Fred Zimet, 28, born Austria; mother Yettie Katz, 28, Austria.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:NQYF-3MS",l:"FamilySearch ark 1:1:NQYF-3MS"},
+ {t:"Friedrich Zimmet, S.S. Columbus, arrived New York 1928",
+  c:"New York, New York Passenger and Crew Lists, 1909, 1925–1958. Aged 53; birth indexed only as Roumania, estimated 1875 — the town on the sheet is crossed by an inspector’s ink and the indexers could not read it either.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:24XC-C86",l:"FamilySearch ark 1:1:24XC-C86"},
+ {t:"Lina Zimmet Kreisler — Social Security NUMIDENT",
+  c:"Born 27 February 1914 at Leipzig, daughter of Fred Zimmet and Yettie Katz. The record that settled her dates, which the family tree had wrong at both ends.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:6KMV-19D7",l:"FamilySearch ark 1:1:6KMV-19D7"},
+ {t:"Josef Leo Zimmet — Social Security NUMIDENT",
+  c:"Born 7 April 1917 at Leipzig, son of Fred Zimet and Getta Katz.",
+  u:"https://www.familysearch.org/ark:/61903/1:1:6KMB-SMY7",l:"FamilySearch ark 1:1:6KMB-SMY7"}]},
 
 {g:"Cemeteries — New York",items:[
  {t:"The Kew Gardens Anshe Sholom plot, New Montefiore Cemetery",
