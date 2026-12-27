@@ -215,7 +215,7 @@ footer{text-align:center;color:var(--faint);font-size:12px;font-family:system-ui
     <button data-v="about" aria-selected="true"><b>Start</b><i>Four families, and the three findings that changed the chart</i></button>
     <button data-v="tree"><b>Fan chart</b><i>Six generations of direct ancestors — and the gaps in them</i></button>
     <button data-v="fam"><b>Family</b><i>Every branch, with links to the records behind each person</i></button>
-    <button data-v="docs"><b>Records</b><i>Fourteen documents, transcribed from the originals</i></button>
+    <button data-v="docs"><b>Records</b><i>Sixteen documents, transcribed</i></button>
     <button data-v="time"><b>Timeline</b><i>1815 to 2024, as stories or as a bare chronology</i></button>
     <button data-v="place"><b>Places</b><i>Where each generation lived, mapped</i></button>
     <button data-v="sum"><b>Findings</b><i>What is settled, what was overturned, what is still open</i></button>
@@ -503,7 +503,8 @@ footer{text-align:center;color:var(--faint);font-size:12px;font-family:system-ui
       <tr><td>What became of Minnie Kantor, born July 1893, present in 1900 and 1905 and then absent from every later record. The one Minnie Kantor buried at her mother's cemetery died in 1938 aged <strong>70</strong>, so she is a different woman — that candidate is now ruled out.</td><td>Mount Lebanon's own plot register, which Find a Grave does not carry</td></tr>
       <tr><td>Where Jacob Kantor is buried. He is <strong>not</strong> among the sixty-five Kantors at Mount Lebanon, where his widow lies — so he died before the family had a plot there, or somewhere else entirely.</td><td>Brooklyn and Queens death indexes, 1900–1933</td></tr>
       <tr><td>Who the three Makranskys at Mount Lebanon were — Rachel "Rae" Kapuss Makransky (1865–1932), a second Rachel (1932) and Samuel Makransky (1943). Anna died a year after Rachel, in the same cemetery.</td><td>Their death certificates, which would name Morris and Anna as parents if they were Anna's siblings</td></tr>
-      <tr><td>Where Semi Zimmet and his widow Vali are buried in Tel Aviv, and whether they had children. The tree carries no sources for either of them.</td><td>The Tel Aviv burial registers; the Israeli press archive, which holds the papers a December 1956 death notice would have run in</td></tr>
+      <tr><td>Whether the Shmuel Zimet buried at Kiryat Shaul, Tel Aviv, is Semi. The Hebrew date on the grave, 15 Tevet 5717, fits his death on 18 December 1956, but the record names no father. Vali's grave has not been found.</td><td>A photograph of the stone; the Tel Aviv burial society</td></tr>
+      <tr><td>What became of four of Josef Zimmet's children: Hindel, Hersch, Rafael and Katharina, and of Wolf after his marriage in Bucharest in 1930.</td><td>Arolsen Archives; the Israel Genealogy Research Association; the page naming Josef's granddaughter, whose parent was one of the eight</td></tr>
       
       <tr><td>Whether Lina and Zoltan had children after 1950. Their son <strong>Alan F. Kreisler</strong> was three in April 1950; any later child would not appear in a public record yet open.</td><td>Lina's 2001 death notice, which would list survivors</td></tr>
       <tr><td>Whether Rose and Samuel Teitelbaum had children at all. None was present in 1950, when Rose was 44 and the couple were living in her sister's household.</td><td>Their 1988 death notices in the Queens papers</td></tr>
@@ -573,7 +574,7 @@ const P={
 4:{src:[["1928 Columbus manifest","https://www.familysearch.org/ark:/61903/1:1:24XC-C86"],["Minnie’s Chicago birth certificate","https://www.familysearch.org/ark:/61903/1:1:NQR3-3YG"],["Rosa’s Chicago birth certificate","https://www.familysearch.org/ark:/61903/1:1:NQYF-3MS"]],n:"Friedrich Zimmet",s:"1875 – 1937",f:"z",d:[
  "Born 10 May 1875. The only contemporary records of his birthplace — his daughters’ Chicago birth certificates — say one word: <strong>Austria</strong>.",
    "Best reading of the town: <strong>Podhajce, Galicia</strong>, today Pidhaitsi in Ternopil oblast, Ukraine. This is an inference, not a documented fact.",
-   "It rests on two indirect things: his brother Josef is recorded as born at Podhajce in 1866, on a tree entry carrying no source, and the 1928 manifest gives his birth town as a word beginning PODH before an inspector’s ink crosses it.",
+   "It rests on two indirect things: the Rădăuți registers record his brother Josef as born at Podhajce in 1866, son of a barkeeper there, and the 1928 manifest gives his birth town as a word beginning PODH before an inspector’s ink crosses it.",
  "A merchant. By family account he visited cousins in Milwaukee and Chicago in 1902.",
  "Sailed on the S.S. Columbus to New York in October 1928, aged 53, on a visa issued at Berlin.",
  "Died in 1937 at Rădăuți. His grave has not been identified.",
@@ -769,6 +770,28 @@ const DOCS=[
  en:"Here rests my dear wife and our most beloved mother — Jetti Zimmet, née Katz, born 8 October 1876 in Radautz, died 24 December 1930 in Leipzig.",
  note:"\u201cMy dear wife\u201d is Friedrich's own voice. He outlived her by seven years and set the stone. Leo was thirteen. The stone still stands; the Leipzig community put a photograph of it online in 2024, ninety-four years after it was cut."},
 
+{t:"A barkeeper in Podhajce",y:"1895 – 1912",u:"https://www.jewishgen.org/databases/romania/BucovinaVRs.htm",
+ src:"Bukovina Births · JewishGen's English index of the Rădăuți civil registers",
+ who:["Fischel Zimmet","Libe","Josef Zimmet","Channe Sternlieb"],
+ sheet:{hd:"JewishGen index entries",ti:"Children of Josef Zimmet",rows:[
+   ["Hindel","15 Jan 1895"],["Hersch","1 May 1896"],["Fischel","26 Jan 1898"],["Rafael","28 Jan 1900"],["Wolf","21 Mar 1902"],["Karoline","26 May 1904"],["Katharina","29 Jan 1909"],["Samuel Isak","28 Aug 1912"],
+   ["Father","b. 2 Mar 1866, Podhajce"],["His parents","Fischel and Libe, Podhajce"],["Mother","Channe Sternlieb, Rădăuți"]]},
+ orig:"son of Fischel and Libe Zimmet, barkeeper in Podhajce",
+ en:"Eight entries, 1895 to 1912. Taken from JewishGen's English index; the German originals have not been seen.",
+ note:"The entries describe Josef as the son of Fischel and Libe Zimmet, <strong>barkeeper in Podhajce</strong>; the 1909 entry has the couple at Hliboka instead. They put Josef's birth at 2 March 1866, where the family tree says August. Two later marriages were written in the margins: Wolf's in Bucharest in 1930 and Samuel Isak's there in 1939."},
+
+{t:"Pages of Testimony",y:"from 1962",u:"https://collections.yadvashem.org/en/names/1632427",
+ src:"Central Database of Shoah Victims' Names · Yad Vashem, Jerusalem",
+ who:["Josef Zimmet","Channe Sternlieb","Fischel Zimmet (the son)"],
+ sheet:{hd:"Page of Testimony",ti:"Zimet, Josef",rows:[
+   ["Born","1865 · Podhajce, Galicia"],["Father","Fischel"],["Mother","Taube"],
+   ["Wife","Chana née Sternlieb"],["Children","8"],["Residence","Radautz, Bukovina"],["Occupation","Merchant"],
+   ["During the war","Transnistria"],["Place of death","Mogilev"],
+   ["Filed by","Fritz Zimet, son · Bnei Brak, 18.7.62"]]},
+ orig:"Podheize – Galizien · Radautz – Bukowina · Kaufmann · Transnistrien · Mogilev · Fritz Zimet, Sohn · פישל צימט",
+ en:"Filled in by hand by Josef's son, who wrote his name as Fritz Zimet and signed in Hebrew as Fischel Zimet. He filed one for his mother as well, and one for her brother Schmuel.",
+ note:"Yad Vashem's index calls the person who filed this “Fischel Izik”; the form itself shows it was Fischel Zimet. He names his father's birthplace as Podhajce, which agrees with the Rădăuți registers. He names Josef's mother as Taube, where the registers say Libe, and that is unresolved. He puts the death at Mogilev; a great-nephew's page says starvation at Murafa. None of the pages gives a date."},
+
 {t:"Two certificates in Cook County",y:"1904 and 1905",u:"https://www.familysearch.org/ark:/61903/1:1:NQR3-3YG",
  src:"Illinois, Cook County, Birth Certificates, 1871–1953 · certificates 19958 and 20272",
  who:["Friedrich Zimmet","Jetti Katz","Minna Zimmet","Rose (Rosa) Zimmet"],
@@ -902,6 +925,7 @@ const STORIES=[
 ["1928","Across on the Columbus","Friedrich Zimmet, 53, lands in New York with a visa issued at Berlin. Yetti stays in Leipzig. It is the last crossing he makes.",["Friedrich Zimmet"],"us"],
 ["1930","The stone in Leipzig","Yetti dies on Christmas Eve. Friedrich has cut into the granite: my dear wife and our most beloved mother. Leo is thirteen. The stone survives the war, the cemetery's buildings do not.",["Jetti Katz","Friedrich Zimmet"],"eu"],
 ["1937","Two deaths at Rădăuți","Friedrich's sister Taube dies on 13 February and is buried beside her husband, who had died seventeen years earlier. Friedrich himself dies later the same year, back in the town his wife came from. His grave has not been found.",["Taube Zimmet","Friedrich Zimmet"],"eu"],
+["1941","Across the Dniester","Friedrich's brother Josef and his wife Channe, both around seventy or older, are deported from Rădăuți to Transnistria and do not survive. Their son Fischel does. In 1962, in Bnei Brak, he writes their names on Yad Vashem's forms.",["Josef Zimmet","Channe Sternlieb","Fischel Zimmet"],"eu"],
 ["1954","Brooklyn","Leo Zimmet and Shirley Goldin take out licence number 1992. Bukovina by way of Leipzig, and Grodno by way of Harlem, become one family.",["Josef Leo Zimmet","Shirley Goldin"],"us"],
 ["2024","Ninety-four years later","The Leipzig Jewish community puts its cemetery database online, and a photograph of Yetti's headstone appears — legible, upright, and bearing her husband's words.",["Jetti Katz"],"eu"]
 ];
@@ -1017,34 +1041,38 @@ renderMap();
 /* ===================== DESCENDANT TREE ===================== */
 const BRANCHES=[
 {k:"z",h:"Zimmet",s:"Podhajce in Galicia → Rădăuți in the Bukovina → Leipzig → New York",
- t:[{n:"Fischel Zimmet",alt:"Ephraim-Fischel · Yerucham-Fishel",tag:["t1","Documented"],
-  d:"date unknown",dp:"Rădăuți, Bukovina",
-  sp:{n:"Libe (Lieb, Luba, Libby)",tag:["t2","Tree"]},
-  note:"Named as the father on two of his children's headstones, which is how we have him at all. Probably dead before 1898, when a grandson was named Fischel for him.",
+ t:[{src:[["Bukovina Births — Josef's children, 1895–1898","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"]],n:"Fischel Zimmet",alt:"Ephraim-Fischel · Yerucham-Fishel",tag:["t1","Documented"],
+  bp:"Podhajce, Galicia — a barkeeper there",d:"date unknown",dp:"Rădăuți, Bukovina",
+  sp:{n:"Libe (Lieb, Luba, Libby)",tag:["t1","Documented"],bp:"Podhajce, Galicia",src:[["Bukovina Births — Josef's children, 1895–1898","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"]]},
+  note:"No longer a name on a headstone alone. The Rădăuți birth records of his grandchildren, written in the 1890s, describe his son Josef as <strong>son of Fischel and Libe Zimmet, barkeeper in Podhajce</strong> — a contemporary record giving both his and his wife's names, their trade, and the town they kept it in. He is also named as the father on two of his children's headstones. In 1909 another entry has the couple at Hliboka, where their son Salomon also lived. One conflict: a grandson's Page of Testimony names Josef's mother <strong>Taube</strong>, not Libe. It may be a second name, a second wife, or a slip. Probably dead before 1898, when a grandson was named Fischel for him.",
   kids:[
-  {n:"Josef Zimmet",tag:["t2","Tree"],b:"2 August 1866",bp:"Podhajce, Galicia",
-   d:"about 1940",dp:"Murafa, Sharhorod district, Vinnytsia",
-   sp:{n:"Channe Sternlieb",m:"married 29 May 1901, Rădăuți"},
-   note:"His death date and place carry no source. Murafa held one of the Transnistrian ghettos to which the Jews of Bukovina were deported from October 1941, so the date may be approximate for a death there.",
+  {src:[["Rădăuți births — his children, 1895–1912","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"],["Page of Testimony, by his son","https://collections.yadvashem.org/en/names/1632427"],["Page of Testimony, by a great-nephew","https://collections.yadvashem.org/en/names/5649971"]],n:"Josef Zimmet",tag:["t1","Documented"],b:"2 March 1866",bp:"Podhajce, Galicia",
+   d:"in the Shoah, after the deportations of October 1941 — no date recorded",dp:"Transnistria: Murafa or Mogilev-Podolski",
+   sp:{src:[["Page of Testimony, by her son","https://collections.yadvashem.org/en/names/900498"]],n:"Channe Sternlieb",b:"1872, Bukovina — daughter of Hersch Sternlieb and Gitel née Walach",m:"married 29 May 1901, Rădăuți — vol. III, p. 55/56, entry 31",d:"murdered in Transnistria — Mogilev-Podolski, by her son's account"},
+   note:"His children's birth entries follow his working life: day labourer, miller by 1902, barkeeper at Wladika in 1909, grocer in 1912. Deported to <strong>Transnistria</strong> in his mid-seventies. The two accounts of his death disagree. His son Fischel wrote <strong>Mogilev</strong>; a great-nephew, Max Gelber, wrote that he had been a synagogue treasurer and died of <strong>starvation at Murafa</strong>, which is also the place the family tree gives. A granddaughter's page says only that he died of hunger. That page carries a <strong>photograph of him</strong>, an old man with a full white beard. It gives his wife's maiden name as Teitelbaum, against Sternlieb everywhere else, so the match is very likely rather than certain. Channe's brother Schmuel Sternlieb, a tailor born in 1880, died at Mogilev too.",
    kids:[
-    {n:"Hindel Zimmet",b:"1895",bp:"Rădăuți",tag:["t1","Documented"]},
-    {n:"Hersch Zimmet",b:"1896",bp:"Rădăuți",tag:["t1","Documented"]},
-    {n:"Fischel Zimmet",b:"1898",bp:"Rădăuți",tag:["t1","Documented"],note:"Named for his grandfather."},
-    {n:"Rafael Zimmet",b:"1900",bp:"Rădăuți",tag:["t1","Documented"]},
-    {n:"Wolf Zimmet",b:"1902",bp:"Rădăuți",tag:["t1","Documented"]},
-    {n:"Karoline Zimmet",b:"1904",bp:"Rădăuți",d:"July 1904",dp:"Rădăuți",tag:["t1","Documented"],note:"Died in infancy, within months of her birth."},
-    {n:"Katharina Zimmet",b:"1909",bp:"Rădăuți",tag:["t1","Documented"]},
-    {n:"Samuel Isak Zimmet",b:"1912",bp:"Rădăuți",tag:["t1","Documented"],
-     note:"All eight children come from the Rădăuți birth index. What became of the seven who survived infancy is not known."}
+    {n:"Hindel Zimmet",b:"15 January 1895",bp:"Rădăuți",tag:["t1","Documented"],note:"Fate not found."},
+    {n:"Hersch Zimmet",b:"1 May 1896",bp:"Rădăuți",tag:["t1","Documented"],note:"Fate not found. The Hersch Zimet deported from Vienna in 1941 was born on a different date and is not him."},
+    {src:[["Gravestone, Holon","https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0206119"],["The page he filed in 1962","https://collections.yadvashem.org/en/names/1632427"]],n:"Fischel “Fritz” Zimmet",b:"26 January 1898",bp:"Rădăuți",d:"11 April 1987",dp:"Israel",bur:"Holon Cemetery",tag:["t1","Documented"],
+     sp:{n:"Rozalia (Reiska) Fischbein",d:"7 August 1980"},
+     note:"<strong>He survived.</strong> A Transnistria list has a “Zimmet, Friedrich (Fischel)” in the Djurin ghetto, very probably him. By July 1962 he was living in Bnei Brak, where he filled in a Page of Testimony for his father, writing his name as Fritz and signing in Hebrew as Fischel. His gravestone remembers his parents, Yosef Zimet and Chana née Sternlieb, among those who perished."},
+    {n:"Rafael Zimmet",b:"28 January 1900",bp:"Rădăuți",tag:["t1","Documented"],note:"Fate not found."},
+    {src:[["Note on his birth entry","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"]],n:"Wolf Zimmet",b:"21 March 1902",bp:"Rădăuți",tag:["t1","Documented"],
+     sp:{n:"Paula Barid",b:"of Lespezi",m:"married 29 January 1930, Bucharest"},note:"The marriage was written into the margin of his birth entry. Nothing found after 1930."},
+    {n:"Karoline Zimmet",b:"26 May 1904",bp:"Rădăuți",d:"4 July 1904",dp:"Rădăuți",tag:["t1","Documented"],note:"Died at five weeks."},
+    {n:"Katharina Zimmet",b:"29 January 1909",bp:"Wladika, by Rădăuți",tag:["t1","Documented"],note:"Fate not found."},
+    {src:[["Note on his birth entry","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"],["Gravestone, Rishon LeZion","https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0223199"]],n:"Samuel Isak Zimmet",b:"28 August 1912",bp:"Wladika, by Rădăuți",d:"probably 1 July 1996",dp:"Israel",bur:"probably Ganei Ester Cemetery, Rishon LeZion",tag:["t1","Documented"],
+     sp:{n:"Sima Lichtiger",b:"23 September 1914, Chișinău",m:"married 14 January 1939, Bucharest"},
+     note:"The marriage is documented. The grave is a strong match rather than a proven one: it is for an Isak Zimet, son of Yosef, who appears to have died in his 84th year, which is the age Samuel Isak would have been. Of the eight children, four remain untraced: Hindel, Hersch, Rafael and Katharina. The Rădăuți memorial at Holon names Chana and Joseph Zimet and none of their children, which is a hopeful sign but not proof."}
    ]},
   {src:[["1928 Columbus manifest","https://www.familysearch.org/ark:/61903/1:1:24XC-C86"],["Minnie’s Chicago birth certificate","https://www.familysearch.org/ark:/61903/1:1:NQR3-3YG"]],n:"Friedrich Zimmet",tag:["t1","Documented"],b:"10 May 1875",bp:"Austria — probably Podhajce, Galicia (now Pidhaitsi, Ukraine)",
    d:"1937",dp:"Rădăuți",bur:"grave not identified",
    sp:{n:"Jetti (Yetti) Katz",b:"10 October 1876, Rădăuți",d:"24 December 1930, Leipzig"},
-   note:"<strong>On his birthplace, plainly:</strong> no document names his town. The two Chicago birth certificates of his daughters, the only contemporary records that state it, both say simply <em>Austria</em>, and the 1928 manifest index says <em>Roumania</em> — the country he was living in by then. Podhajce is an inference from two indirect things: his brother Josef is recorded as born there, on a tree entry with no source, and the manifest’s illegible town begins PODH. Austria fits Galicia. He and Yetti spent roughly five years in America in the 1900s \u2014 two daughters born in Chicago, a son born and buried in Brooklyn \u2014 and then went back to Europe, to Leipzig. The family account that he \u201cvisited\u201d Milwaukee and Chicago in 1902 understates it. A merchant. Sailed to New York on the S.S. Columbus, arriving 29 October 1928 aged 53 on a visa issued at Berlin. The one Friedrich Zimmet in the Rădăuți cemetery index lies in a row of 1916–19 burials, so it is not him.",
+   note:"<strong>On his birthplace:</strong> no record of his own birth has been found, so Podhajce is a strong inference. The Rădăuți registers record his brother Josef as born there in 1866, son of <strong>Fischel and Libe Zimmet, barkeeper in Podhajce</strong>, and the 1928 manifest’s half-crossed-out town begins PODH. The two Chicago birth certificates of his daughters say simply <em>Austria</em>, and the manifest index says <em>Roumania</em>. Austria fits Galicia. He and Yetti spent roughly five years in America in the 1900s \u2014 two daughters born in Chicago, a son born and buried in Brooklyn \u2014 and then went back to Europe, to Leipzig. The family account that he \u201cvisited\u201d Milwaukee and Chicago in 1902 understates it. A merchant. Sailed to New York on the S.S. Columbus, arriving 29 October 1928 aged 53 on a visa issued at Berlin. The one Friedrich Zimmet in the Rădăuți cemetery index lies in a row of 1916–19 burials, so it is not him.",
    kids:[
-    {n:"Samuel \"Semi\" Zimmet",tag:["t2","Tree"],b:"24 March 1902",bp:"Bukovina, Austria",
+    {n:"Samuel \"Semi\" Zimmet",tag:["t2","Tree"],src:[["Burial, Kiryat Shaul (probable)","https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0332446"]],bur:"probably Kiryat Shaul Cemetery, Tel Aviv",b:"24 March 1902",bp:"Bukovina, Austria",
      d:"18 December 1956",dp:"Tel Aviv, Israel",
-     sp:{n:"Vali",b:"8 December 1918, Lovosice (Lobositz), Bohemia",d:"18 February 2013, Tel Aviv"},
+     sp:{n:"Vali (Malka) Fuchs",b:"8 December 1918, Lovosice (Lobositz), Bohemia",d:"18 February 2013, Tel Aviv"},
      note:"Family memory placed him in Israel, and the tree confirms it: he died at Tel Aviv in 1956 and his widow Vali lived on there until 2013, aged 94. That is why he leaves no American trace — he is the one of the six who went the other way. The FamilySearch tree records no children, but the 1983 family chart gives him a daughter, and her sons bear Hebrew names.",
      kids:[{n:"Judy",tag:["t3","1983 chart"],living:true,sp:{n:"Mordechai"},
        note:"On the 1983 chart, drawn below Sam and Vali. If the chart is right, there are Israeli cousins.",
@@ -1086,8 +1114,20 @@ const BRANCHES=[
       ]}
      ]}
    ]},
-  {src:[["Radautz cemetery index","https://kehilalinks.jewishgen.org/radauti/"]],n:"Salomon Zimmet",alt:"Shlomo-Zalman ben Yerucham-Fishel",tag:["t1","Documented"],
-   d:"22 January 1935",dp:"Rădăuți",bur:"Radautz Jewish cemetery, Lot 19, row 7 — headstone photographed"},
+  {src:[["Radautz cemetery index","https://kehilalinks.jewishgen.org/radauti/"],["Births of his grandchildren, 1912–1924","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"]],n:"Salomon Zimmet",alt:"Shlomo-Zalman ben Yerucham-Fishel",tag:["t1","Documented"],
+   d:"22 January 1935",dp:"Rădăuți",bur:"Radautz Jewish cemetery, Lot 19, row 7 — headstone photographed",
+   sp:{n:"Taube Gelber",b:"of Hliboka, Bukovina"},
+   note:"An estate manager at Hliboka. Several of his children moved to <strong>Leipzig</strong>, the city where his brother Friedrich lived.",
+   kids:[
+    {src:[["Births of her children","https://www.jewishgen.org/databases/romania/BucovinaVRs.htm"]],n:"Jetti Zimmet",tag:["t1","Documented"],b:"1891",bp:"Hliboka",sp:[{n:"Juda Leib Jägendorf",m:"married 10 November 1911, Rădăuți"},{n:"David Vollender",m:"married 4 December 1921, Rădăuți"}],
+     kids:[{n:"Fanny Jägendorf",b:"10 October 1912",bp:"Rădăuți",tag:["t1","Documented"]},{n:"Lina Jägendorf",b:"3 December 1914",bp:"Rădăuți",tag:["t1","Documented"]},{n:"Clara Adele Vollender",b:"7 January 1923",d:"23 January 1923",dp:"Rădăuți",tag:["t1","Documented"]},
+      {n:"Max Vollender",tag:["t1","Documented"],note:"Probably the Max Gelber who filed Pages of Testimony for his aunts Mina and Anna and his great-uncle Josef. Gelber was his father's father's name."}]},
+    {src:[["German Federal Archives memorial list","https://collections.yadvashem.org/en/names/11659161"],["Page of Testimony, by her nephew","https://collections.yadvashem.org/en/names/1049700"]],n:"Mina Zimmet Wuhl",tag:["t1","Documented"],b:"27 July 1898",bp:"Hliboka",d:"28 May 1942",dp:"Ravensbrück",sp:{n:"Moritz Wuhl"},note:"A merchant in Leipzig. Sent from Leipzig to Ravensbrück on 25 April 1941 and murdered."},
+    {src:[["Page of Testimony, by her nephew","https://collections.yadvashem.org/en/names/1051145"]],n:"Anna Zimmet Hilsenrath",tag:["t1","Documented"],b:"1906",bp:"Hliboka",d:"in the Shoah",dp:"Auschwitz",sp:{n:"Yosef Hilsenrath"},note:"A saleswoman in Leipzig."},
+    {src:[["German Federal Archives memorial list","https://collections.yadvashem.org/en/names/14982709"]],n:"Anna Zimmet Rosner",b:"6 July 1896",bp:"Hliboka",d:"deported 26 February 1943, Berlin to Auschwitz",note:"Placed here because she too was a Zimmet born at Hliboka who lived in Leipzig. No record found names her parents."},
+    {src:[["Page of Testimony, by his brother-in-law","https://collections.yadvashem.org/en/names/1604466"]],n:"Leib Leopold Zimmet",tag:["t1","Documented"],bp:"Hliboka",d:"in the Shoah",dp:"Lublin",sp:{n:"Roza Langberg"},note:"A merchant. The page names his father as Zalman."},
+    {src:[["The page she filed for Mina","https://collections.yadvashem.org/en/names/2032573"]],n:"Gusta Zimmet",tag:["t1","Documented"],note:"Survived, and filed a page for her sister Mina."}
+   ]},
   {src:[["Radautz cemetery index","https://kehilalinks.jewishgen.org/radauti/"]],n:"Taube (Toibe, Toni) Zimmet",alt:"bat Ephraim-Fischel",tag:["t1","Documented"],
    d:"13 February 1937",dp:"Rădăuți",bur:"Radautz Jewish cemetery, Lot 26, row 11 — headstone photographed",
    sp:{n:"Moses Surkis",d:"8 December 1920, Rădăuți"},
@@ -1360,7 +1400,19 @@ const SOURCES=[
   u:"https://kehilalinks.jewishgen.org/radauti/",l:"Radauti KehilaLinks — cemetery index"},
  {t:"Graves of Salomon Zimmet (d. 1935) and Taube Zimmet Surkis (d. 1937)",
   c:"Radautz Jewish cemetery index, Lot 19 row 7 and Lot 26 row 11; headstones photographed. Both name their father as a Fishel.",
-  u:"https://kehilalinks.jewishgen.org/radauti/",l:"Radauti KehilaLinks"}]},
+  u:"https://kehilalinks.jewishgen.org/radauti/",l:"Radauti KehilaLinks"},
+ {t:"Pages of Testimony for Josef and Channe Zimmet",
+  c:"Filed by their son Fischel, Josef’s on 18 July 1962. Give Josef’s birthplace as Podhajce and both deaths at Mogilev. A great-nephew’s separate page gives Josef’s death as starvation at Murafa.",
+  u:"https://collections.yadvashem.org/en/names/1632427",l:"Yad Vashem — Shoah Names Database"},
+ {t:"Gravestone of Fischel “Fritz” Zimet, died 11 April 1987",
+  c:"Holon Cemetery, Israel. Names his parents, Yosef Zimet and Chana née Sternlieb, among those who perished in the Shoah.",
+  u:"https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0206119",l:"JewishGen burial registry (free login)"},
+ {t:"Mina Wuhl née Zimet, of Leipzig, died 28 May 1942",
+  c:"Daughter of Friedrich’s brother Salomon. Listed in the German Federal Archives memorial book.",
+  u:"https://collections.yadvashem.org/en/names/11659161",l:"Yad Vashem — Shoah Names Database"},
+ {t:"Children of Josef Zimmet, Rădăuți, 1895–1912",
+  c:"Eight births. The entries describe the father as born 2 March 1866 at Podhajce, son of Fischel and Libe Zimmet, barkeeper there. Margin notes record two later marriages in Bucharest.",
+  u:"https://www.jewishgen.org/databases/romania/BucovinaVRs.htm",l:"JewishGen \u2014 Bukovina Births"}]},
 
 {g:"Leipzig",items:[
  {t:"Grave of Jetti Zimmet, née Katz, died 24 December 1930",
